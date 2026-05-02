@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>The Sharp Cut | Premium Barber Shop</title>
+    <title>Sharp Cut</title>
     <link rel="stylesheet" href="style.css">
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;600;800&display=swap" rel="stylesheet">
 </head>
@@ -43,46 +43,29 @@
 <section id="book">
     <div class="booking-container">
         <h2>Book Appointment</h2>
-        <form id="bookingForm">
-            <input type="text" placeholder="Full Name" required>
-            <input type="email" placeholder="Email Address" required>
-            <select required>
-                <option value="">Select Service</option>
-                <option>Classic</option>
-                <option>Signature</option>
-                <option>Beard Trim</option>
-            </select>
-            <input type="date" required>
-            
-            <div class="form-cta-container">
-                <button type="submit" class="btn-primary">
-                Confirm Booking
-                </button>
-            </div>
-        </form>
+<form id="bookingForm" data-netlify="true">
+    <input type="hidden" name="form-name" value="BarberBooking" />
+    <input name="Full_Name" type="text" placeholder="Full Name" required>
+    
+    <select name="Service" required>
+        <option value="">Select Service</option>
+        <option>Classic</option>
+        <option>Signature</option>
+        <option>Beard Trim</option>
+    </select>
+    
+    <input name="Date" type="date" required>
+    
+    <div class="form-cta-container">
+        <button id="submitBtn" type="submit" class="btn-primary">
+            Confirm Booking
+        </button>
+    </div>
+</form>
+
         <div id="successMsg" class="hidden">✓ Booking Sent Successfully!</div>
     </div>
 </section>
-
-   <!-- <section id="book">
-        <div class="booking-container">
-            <h2>Book Appointment</h2>
-            <form id="bookingForm">
-                <input type="text" placeholder="Full Name" required>
-                <input type="email" placeholder="Email Address" required>
-                <select required>
-                    <option value="">Select Service</option>
-                    <option>Classic Cut</option>
-                    <option>Signature Fade</option>
-                    <option>Beard Trim</option>
-                </select>
-                <input type="date" required>
-                <button type="submit" class="btn-submit">Confirm Booking</button>
-            </form>
-            <div id="successMsg" class="hidden">Booking Successful! We'll see you then.</div>
-        </div>
-    </section> -->
-
     <script src="script.js"></script>
 </body>
 </html>
